@@ -1,0 +1,18 @@
+{
+  "cordova": {
+    "conditions": [],
+    "actions": [
+      {
+        "id": "immersive-mode",
+        "scriptName": "ImmersiveMode",
+        "highlight": false
+      },
+      {
+        "id": "exit-immersive-mode",
+        "scriptName": "ExitImmersiveMode",
+        "highlight": false
+      }
+    ],
+    "expressions": []
+  }
+}

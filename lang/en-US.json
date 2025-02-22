@@ -1,0 +1,31 @@
+{
+  "languageTag": "en-US",
+  "fileDescription": "Strings for Hide ios homebutton Plugin",
+  "text": {
+    "plugins": {
+      "paulplay_hidehomebutton": {
+        "name": "Hide ios homebutton",
+        "description": "Integration for the haptic engine found on iPhones. Use this plugin to create satisfying vibrations with varying length and intensity.",
+        "help-url": "https://github.com/armandoalonso/c3IDE",
+        "properties": {},
+        "aceCategories": {
+          "cordova": "value"
+        },
+        "conditions": {},
+        "actions": {
+          "immersive-mode": {
+            "list-name": "Immersive Mode",
+            "display-text": "Enter immersive mode",
+            "description": "the homebutton will be hidden and all system gestures deferred."
+          },
+          "exit-immersive-mode": {
+            "list-name": "Exit Immersive Mode",
+            "display-text": "Exit immersive mode",
+            "description": "All system gestures will return to normal"
+          }
+        },
+        "expressions": {}
+      }
+    }
+  }
+}
